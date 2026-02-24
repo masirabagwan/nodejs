@@ -16,3 +16,4 @@ Command: git add filename
 
 5. git commit
 -Saves staged changes with a message.
+Command: git commit -m "Description"
