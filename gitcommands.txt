@@ -1,0 +1,18 @@
+1. git init
+-Initializes a new Git repository in your project folder.
+Command: git init
+
+2. git clone
+-Copies an existing repository from GitHub to your local machine.
+Command: git clone https://github.com/username/repository-name.git
+
+3. git status
+-Shows the current status of files.
+Command: git status
+
+4. git add
+-Adds files to the staging area (preparing for commit).
+Command: git add filename
+
+5. git commit
+-Saves staged changes with a message.
